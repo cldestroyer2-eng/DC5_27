@@ -35,7 +35,14 @@ import ApplicationLogo from '@/Components/ApplicationLogo.vue';
                 Profile
             </Link>
 
-
+            <Link
+                href="/logout"
+                method="post"
+                as="button"
+                class="mt-auto block w-full rounded px-4 py-2 text-left text-white hover:bg-gray-700"
+            >
+                Log out
+            </Link>
         </div>
     </aside>
 </template>
